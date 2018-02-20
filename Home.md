@@ -1,3 +1,3 @@
 # ER diagram
 
-![TestGuru database schema](wiki/TestGuru.png)
+![TestGuru database schema](https://github.com/akaruitori/test-guru/raw/master/wiki/TestGuru.png)
